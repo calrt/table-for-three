@@ -503,6 +503,14 @@ var used=LS.get('t43.used'); if(!used||typeof used!=='object') used={};
   else if(S.phase!=='home'&&S.phase!=='final'&&old){stale=true;}
 })();
 
+(function jump(){
+  var c=location.hash==='#main'?1:location.hash==='#dessert'?2:-1;
+  if(c<0)return;
+  var n=S.names;S=fresh();
+  S.names=n.map(function(x,i){return String(x||'').trim()||('Player '+(i+1))});
+  S.c=c;S.phase='course';stale=false;
+  try{history.replaceState(null,'',location.pathname)}catch(e){}
+})();
 function save(){S.ts=Date.now();LS.set(KEY,S)}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function nm(i){return esc(S.names[i])}
@@ -532,7 +540,7 @@ function unlockAudio(){
   if(!soundOn)return;
   try{
     if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(C)AC=new C()}
-    if(AC&&AC.state==='suspended')AC.resume();
+    if(AC&&AC.state!=='running'&&AC.resume)AC.resume();
   }catch(e){}
 }
 function beep(f,dur,type,vol,when){
@@ -938,6 +946,7 @@ app.addEventListener('keydown',function(e){
 });
 app.addEventListener('focusout',function(){setTimeout(function(){try{window.scrollTo(0,0)}catch(e){}},60)});
 document.addEventListener('gesturestart',function(e){e.preventDefault()});
+document.addEventListener('touchstart',function(){},{passive:true});
 document.addEventListener('contextmenu',function(e){e.preventDefault()});
 document.addEventListener('dblclick',function(e){e.preventDefault()});
 
