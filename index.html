@@ -194,7 +194,6 @@ var COURSES=[
 var TOTAL_MAX=60;
 
 var TOT=[
-["Sunrise","Sunset"],
 ["Window seat","Aisle seat"],
 ["Cook every night","Wash up every night"],
 ["Send a text","Make a call"],
@@ -203,7 +202,7 @@ var TOT=[
 ["Dogs","Cats"],
 ["Plan every detail","Wing it"],
 ["Give up cheese forever","Give up chocolate forever"],
-["Karaoke solo","Wedding speech"],
+["Karaoke solo","Give the toast"],
 ["Speak every language","Play every instrument"],
 ["Too hot","Too cold"],
 ["Big party","Dinner for four"],
@@ -217,20 +216,17 @@ var TOT=[
 ["Take the last slice","Offer it and regret it"],
 ["Reply instantly","Reply in three days"],
 ["Play to win","Play for fun"],
-["Tea","Coffee"],
 ["Always order dessert","“Just a coffee, thanks”"],
 ["Cry at films","Stone cold"],
 ["Hold the map","Follow whoever has the map"],
 ["Morning person","Night owl"],
 ["House by the sea","Cabin in the mountains"],
 ["Olympic gold","An Oscar"],
-["Forgive in a minute","Hold a tiny grudge"],
-["Meet your great-grandparents","Meet your great-grandchildren"],
 ["Open presents early","Wait for the day"],
 ["Ask for directions","Stay lost with dignity"],
 ["Chat to the taxi driver","Silent ride"],
 ["A year without your phone","A year without sugar"],
-["Shop with a list","Shop on vibes"],
+["Shop with a list","Shop on a whim"],
 ["In the photo","Taking the photo"],
 ["Personal chef","Personal driver"],
 ["Fix it yourself","Call a professional"],
@@ -238,37 +234,111 @@ var TOT=[
 ["Read the instructions","Figure it out"],
 ["Road trip DJ","Road trip snack manager"],
 ["Send it back to the kitchen","Eat it anyway"],
-["Bath","Shower"],
-["Win the argument","Keep the peace"],
 ["Unpack straight away","Live out of the suitcase"],
 ["Lead the way","Happy to follow"],
 ["Wrong lyrics, loudly","Hum quietly"],
 ["Never be late again","Never lose anything again"],
 ["Crossword","Sudoku"],
 ["Pack a week early","Pack in the taxi"],
-["Tell the story","Be in the story"],
-["Fireworks","Fireplace"]
+["Fireworks","Fireplace"],
+["Skip the starter","Skip dessert"],
+["Host the party","Be the guest"],
+["Finish the crossword","Finish the wine"],
+["Trust the sat nav","Trust your instincts"],
+["Sweet popcorn","Salty popcorn"],
+["Early flight","Late flight"],
+["Snorkelling","Skiing"],
+["Cook from a recipe","Cook from memory"],
+["Sing in public","Dance in public"],
+["One long holiday","Lots of weekends away"],
+["Leave the party early","Last one standing"],
+["Always finish the book","Abandon it guilt-free"],
+["Rewatch an old favourite","Something brand new"],
+["Order the usual","Try something new"],
+["Share your chips","Guard your chips"],
+["Crunchy peanut butter","Smooth peanut butter"],
+["Vegemite: love it","Vegemite: no thanks"],
+["Dip a toe in first","Jump straight in"],
+["Up at the first alarm","Snooze five times"],
+["Handwritten card","Funny text"],
+["Remember names","Remember faces"],
+["Tidy as you cook","Bomb site, clean later"],
+["Queue for the famous place","Empty place next door"],
+["Museum","Theme park"],
+["Trivia night","Dance floor"],
+["Scrabble","Monopoly"],
+["Live without music","Live without TV"],
+["Free flights for life","Free restaurants for life"],
+["Pause time","Rewind time"],
+["Talk to animals","Read minds"],
+["Live in a castle","Live on a yacht"],
+["Front row","Back row"],
+["Full sentences","All emojis"],
+["Phone at 5%: panic","Phone at 5%: fine"],
+["Inbox zero","9,999 unread"],
+["Bake the cake","Buy the cake"],
+["Birthday dinner","Birthday party"],
+["Sunday roast","Sunday barbecue"],
+["Picnic","Restaurant"],
+["Sparkling water","Still water"],
+["Red wine","White wine"],
+["Window open","Window shut"],
+["One pillow","A mountain of pillows"],
+["Socks in bed","Absolutely not"],
+["Make the bed every day","Why bother"],
+["Take the stairs","Take the lift"],
+["Lie by the pool","Explore the town"],
+["Travel light","Pack for every scenario"],
+["At the airport three hours early","Run for the gate"],
+["Chat on the plane","Headphones on"],
+["Learn to surf","Learn to salsa"],
+["Run a marathon","Write a novel"],
+["Garden full of flowers","Garden full of veggies"],
+["Ride a horse","Ride a motorbike"],
+["Rain on the roof","Snow at the window"],
+["Forest walk","Beach walk"],
+["Stargazing","Sunset watching"],
+["Tell the joke","Laugh the loudest"],
+["Giving presents","Getting presents"],
+["Surprise me","Tell me the plan"],
+["Decide in a second","Sleep on it"],
+["Comeback on the spot","Comeback three hours later"],
+["Hug hello","Wave hello"],
+["Unknown number: answer","Unknown number: let it ring"],
+["Group chat chatterbox","Group chat lurker"],
+["Keep every photo","Delete ruthlessly"],
+["Sing Happy Birthday loudly","Mime it"],
+["Study the menu online first","Decide at the table"],
+["Order for the whole table","Everyone for themselves"],
+["Steak: rare","Steak: well done"],
+["Tomato sauce in the fridge","Tomato sauce in the cupboard"],
+["Milk in first","Tea in first"],
+["Toast: barely golden","Toast: nearly burnt"],
+["Dunk the biscuit","Never dunk"],
+["Ice cream in a cone","Ice cream in a cup"],
+["Chocolate in the fridge","Chocolate in the pantry"],
+["Lick the bowl","Straight in the sink"]
 ];
 
 var DIAL=[
-["Brunch","Overrated","Underrated"],
+["Brunch","Not for me","Love it"],
 ["Talking during a film","Fine","Unforgivable"],
 ["Regifting a present","Never","Regularly"],
-["Wrapping presents","A treat","A chore"],
+["Wrapping presents","A chore","A treat"],
 ["Pineapple on pizza","A crime","Delicious"],
 ["Camping","Nightmare","Heaven"],
 ["Karaoke","Hide me","Hand me the mic"],
 ["Mornings","Dreadful","Best part of the day"],
 ["A surprise party for me","Please no","Yes please"],
 ["Being five minutes late","Fine","Unforgivable"],
-["Musicals","Overrated","Underrated"],
+["Musicals","Not for me","Love it"],
 ["A cold swim","Never","Every day"],
 ["Spicy food","Mild, thanks","Bring the heat"],
 ["Christmas songs in November","Too soon","About time"],
 ["Phones at the dinner table","Fine","Unforgivable"],
 ["Small talk","Painful","Love it"],
 ["Leftovers","Sad","Better the next day"],
-["Dancing at weddings","Hide me","First one up"],
+["Dancing at parties","Hide me","First one up"],
 ["Board games","Just for fun","Must win"],
 ["Airports","Stressful","Exciting"],
 ["Reality TV","Rubbish","Brilliant"],
@@ -288,34 +358,78 @@ var DIAL=[
 ["Crocs","A crime","Comfort"],
 ["Cooking for a crowd","Stressful","Love it"],
 ["The beach","Sandy and hot","Paradise"],
-["New Year's Eve","Overrated","Best night of the year"],
+["New Year's Eve","Not for me","Best night of the year"],
 ["Queueing","Unbearable","Quite pleasant"],
 ["Olives","Vile","Delicious"],
 ["Reading the instructions","Never","Cover to cover"],
 ["Singing in the car","Silence, please","Full concert"],
 ["Getting up at 5am for a flight","Never","Worth it"],
-["Fancy dress parties","Dread","All in"]
+["Fancy dress parties","Dread","All in"],
+["Tomato sauce in the fridge","Never","Always"],
+["Christmas decorations","Bare minimum","Full wonderland"],
+["Talking to strangers","Avoid","Love it"],
+["The sat nav","Ignore it","Obey it"],
+["Clapping when the plane lands","A crime","Joyful"],
+["Socks with sandals","A crime","Sensible"],
+["Breakfast for dinner","Wrong","Genius"],
+["Sleeping in","Wasted morning","Pure joy"],
+["Getting lost","Panic","Adventure"],
+["Leaving a party","Sneak out","Long goodbyes"],
+["A surprise visitor","Hide","Kettle on"],
+["Flat-pack furniture","Misery","Satisfying"],
+["Parallel parking","Sweaty palms","First go"],
+["Haggling at a market","Mortifying","Thrilling"],
+["Another language on holiday","Point and smile","Have a go"],
+["Up early on holiday","Sacrilege","Best light"],
+["A packed itinerary","Exhausting","Perfect"],
+["Hotel breakfast buffet","One plate","Four trips"],
+["Window shopping","Pointless","Bliss"],
+["Cooking without a recipe","Disaster","Freedom"],
+["The washing up","Leave it till morning","Before bed, always"],
+["A cold shower","Torture","Refreshing"],
+["A rainy day","Ruined","Cosy"],
+["Winter","Hibernate","Best season"],
+["Picnics","Ants and wind","Perfect lunch"],
+["Dogs on the couch","Never","Of course"],
+["Texting back","Days later","In seconds"],
+["Phone calls","Please text","Call me anytime"],
+["Photos of your food","Stop it","Essential"],
+["Watching sport","Yawn","Edge of the seat"],
+["Quiz shows","Stay silent","Shout the answers"],
+["Magic tricks","Eye roll","Amazed every time"],
+["Puns","Groan","Delight"],
+["Dad jokes","Groan","Peak comedy"],
+["Fireworks","Too loud","Magical"],
+["Theme parks","Queue misery","Best day ever"],
+["Spontaneous plans","Stressful","Yes!"],
+["Being the centre of attention","Hide me","Spotlight, please"],
+["Public speaking","Terror","Love a microphone"],
+["The inside of my car","Chaos","Spotless"],
+["Ironing","Never","Even the tea towels"],
+["Writing lists","Never","A list of lists"],
+["Sunday night","Dread","Cosy"],
+["Monday morning","Dread","Fresh start"]
 ];
 
 var RANK=[
 ["Sunday morning, best first",["Lie-in","Long walk","Big breakfast","Getting jobs done"]],
 ["Household crimes, worst first",["Wet towel on the bed","Empty jar back in the cupboard","Dishes “soaking”","Lights left on"]],
 ["Compliments, most wanted first",["Funny","Clever","Kind","Well-dressed"]],
-["Chores, least hated first",["Ironing","Washing up","Vacuuming","Cleaning the bathroom"]],
+["Chores, worst first",["Ironing","Washing up","Vacuuming","Cleaning the bathroom"]],
 ["Scariest first",["Spiders","Public speaking","Heights","Karaoke"]],
 ["Breakfast, best first",["Eggs on toast","Pancakes","Just coffee","Cereal"]],
 ["Holiday, best first",["Tropical island","Ski chalet","European city","Road trip"]],
 ["Superpower, best first",["Flying","Invisibility","Time travel","Reading minds"]],
-["Hardest to give up first",["Your phone","Coffee","Music","Cheese"]],
+["Would miss, most first",["Your phone","Coffee","Music","Cheese"]],
 ["Season, best first",["Summer","Autumn","Winter","Spring"]],
 ["Dinner guest, best first",["A comedian","A chef","A musician","An astronaut"]],
-["Most likely to make you cry first",["A wedding","A sad film","Chopping onions","A sports final"]],
+["Tearjerkers, biggest first",["An airport goodbye","A sad film","Chopping onions","A sports final"]],
 ["Dessert, best first",["Cheesecake","Ice cream","Chocolate cake","Pavlova"]],
-["Worst to forget first",["Your keys","Your phone","Your wallet","A birthday"]],
+["Forgetting these, worst first",["Your keys","Your phone","Your wallet","A birthday"]],
 ["Pizza, best first",["Margherita","Pepperoni","Hawaiian","Veggie"]],
 ["Dream home, most wanted first",["Huge kitchen","Garden","Sea view","Giant bathtub"]],
 ["Travel, best first",["Train","Plane","Car","Boat"]],
-["Most annoying first",["Slow walkers","Loud chewers","Latecomers","Spoilers"]],
+["Most annoying first",["Slow walkers","Queue jumpers","Latecomers","Spoilers"]],
 ["Party role, most you first",["The DJ","The cook","The storyteller","First to leave"]],
 ["Film night, best first",["Comedy","Thriller","Romance","Documentary"]],
 ["Hot drink, best first",["Tea","Coffee","Hot chocolate","Chai"]],
@@ -324,21 +438,46 @@ var RANK=[
 ["Takeaway, best first",["Thai","Indian","Fish and chips","Pizza"]],
 ["Weather, best first",["Blazing sun","Thunderstorm","Snow","Crisp and clear"]],
 ["Olympic event, your best first",["Swimming","Gymnastics","Archery","Marathon"]],
-["Morning, first thing first",["Snooze","Coffee","Exercise","Phone"]],
 ["Talent, most wanted first",["Singing","Dancing","Painting","Cooking like a pro"]],
 ["Friday night, best first",["Dinner out","Dancing","Film at home","Early night"]],
-["Fruit, best first",["Mango","Strawberries","Banana","Watermelon"]]
+["Ice cream, best first",["Vanilla","Chocolate","Mint choc chip","Salted caramel"]],
+["Sandwich, best first",["Cheese toastie","Chicken salad","Egg and lettuce","BLT"]],
+["Dinner party job, most you first",["Cooking","Playlist","Pouring drinks","Washing up"]],
+["Road trip job, most you first",["Driver","Navigator","DJ","Snack distributor"]],
+["Holiday must-have, top first",["The food","The beach","The sights","Doing nothing"]],
+["Rainy day, best first",["Baking","Film marathon","Board games","A good book"]],
+["Chocolate, best first",["Dark","Milk","White","With nuts"]],
+["Potatoes, best first",["Roast","Hot chips","Mash","Baked with toppings"]],
+["Party game, best first",["Charades","Trivia","Cards","Karaoke"]],
+["Time of day, best first",["Early morning","Lunchtime","Golden hour","Late night"]],
+["Next hobby, most likely first",["Piano","Surfing","Italian","Pottery"]],
+["Zoo, first stop first",["Lions","Penguins","Monkeys","Reptile house"]],
+["Cake, best first",["Carrot cake","Lemon drizzle","Sponge and cream","Chocolate mud cake"]],
+["Sport to watch, best first",["Tennis","Cricket","Football","Olympic diving"]],
+["Getaway, best first",["Beach house","Vineyard","Mountain cabin","Big city hotel"]],
+["Sunday dinner, best first",["Roast chicken","Pasta","Curry","Barbecue"]],
+["Worst job first",["Cleaning the oven","Folding fitted sheets","Scrubbing the barbecue","Sorting the Tupperware drawer"]],
+["In a crisis, your best first",["Staying calm","First aid","Giving directions","Making tea"]],
+["Board game role, most you first",["Banker","Rule reader","Secret strategist","Snack fetcher"]],
+["Toast topping, best first",["Butter","Jam","Vegemite","Peanut butter"]],
+["Relaxing, best first",["Bath","Nap","Walk","Trashy TV"]],
+["Would rather meet, top first",["A dinosaur","A dragon","A mermaid","A friendly alien"]],
+["Theme park, first ride first",["Roller coaster","Ferris wheel","Dodgems","Ghost train"]],
+["Christmas, best bit first",["The food","The presents","The music","The afternoon nap"]],
+["Garden, most wanted first",["Veggie patch","Pool","Fire pit","Hammock"]],
+["Smells, best first",["Fresh bread","Cut grass","Rain on hot ground","Coffee"]],
+["Kitchen gadget, most loved first",["Kettle","Toaster","Air fryer","Coffee machine"]]
 ];
 
 var QUIPS=[
-  ["Total strangers.","Have you three met?"],
-  ["Awkward.","Well. That happened."],
-  ["Room to grow.","Hmm."],
+  ["Full of surprises.","A clean miss."],
+  ["Plot twist.","Well. That happened."],
+  ["Room to grow.","Warming up."],
   ["Respectable.","Not bad at all."],
   ["So close.","Nearly psychic."],
   ["Mind readers.","Flawless.","Spooky."]
 ];
-var REVIEWS=["The kitchen is on fire.","Charming chaos.","A solid local favourite.","Booked out till March.","The critics wept."];
+var REVIEWS=["Closed by the council.","Charming chaos.","A solid local favourite.","Booked out till March.","A triumph. Book now."];
 
 /* ---------- state ---------- */
 function fresh(){
@@ -371,6 +510,7 @@ function cname(i){return '<b style="color:'+COL[i]+'">'+nm(i)+'</b>'}
 function initial(i){var a=Array.from(String(S.names[i]||'?'));return esc((a[0]||'?').toUpperCase())}
 function others(i){return [0,1,2].filter(function(x){return x!==i})}
 function kind(){return COURSES[S.c].k}
+function who(){return ((S.first||0)+S.t)%3}
 function total(){var n=0;S.scores.forEach(function(r){r.forEach(function(x){n+=(x||0)})});return n}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function draw(k,n){
@@ -383,8 +523,8 @@ function draw(k,n){
   used[k]=u.concat(out);LS.set('t43.used',used);
   return out;
 }
-function dialPts(a,g){var x=Math.abs(a-g);return x<=5?5:x<=10?4:x<=17?3:x<=25?2:x<=35?1:0}
-function rankPts(a,g){var m=0;for(var i=0;i<4;i++){if(a[i]===g[i])m++}return m===4?5:m}
+function dialPts(a,g){var x=Math.abs(a-g);return x<=8?5:x<=15?4:x<=23?3:x<=32?2:x<=42?1:0}
+function rankPts(a,g){var p=0;for(var i=0;i<4;i++){for(var j=i+1;j<4;j++){if(g.indexOf(a[i])<g.indexOf(a[j]))p++}}return [0,0,1,2,3,4,5][p]}
 
 /* ---------- sound, wake lock, confetti ---------- */
 var AC=null;
@@ -476,14 +616,14 @@ function scoreBlock(p,max,small){
     (small?'':'<div class="quip">'+quip(s)+'</div>')+'</div>';
 }
 function dialHTML(q,mode,o){
-  var w=S.t,inner;
+  var w=who(),inner;
   if(mode==='reveal'){
     inner='<div class="needle" style="left:'+o.g+'%"><i>?</i></div>'+
       '<div class="pin" style="left:'+o.a+'%;--pc:'+COL[w]+'"><b>'+initial(w)+'</b></div>';
   }else if(mode==='set'){
-    inner='<div class="needle mine" id="needle" style="left:'+o.cur+'%;--pc:'+COL[w]+'"><i>'+initial(w)+'</i></div>';
+    inner='<div class="needle mine'+(S.d.touched?' touched':'')+'" id="needle" style="left:'+o.cur+'%;--pc:'+COL[w]+'"><i>'+initial(w)+'</i></div>';
   }else{
-    inner='<div class="needle" id="needle" style="left:'+o.cur+'%"><i>?</i></div>';
+    inner='<div class="needle'+(S.d.touched?' touched':'')+'" id="needle" style="left:'+o.cur+'%"><i>?</i></div>';
   }
   return '<div class="topic">'+esc(q[0])+'</div>'+
     '<div class="poles"><div class="pole l">'+esc(q[1])+'</div><div class="pole r">'+esc(q[2])+'</div></div>'+
@@ -512,25 +652,25 @@ var V={
   },
   course:function(){
     var co=COURSES[S.c];
-    var order=[0,1,2].map(function(i){return '<span style="--c:'+COL[i]+'">'+nm(i)+'</span>'}).join('<i>→</i>');
+    var order=[0,1,2].map(function(k){var i=((S.first||0)+k)%3;return '<span style="--c:'+COL[i]+'">'+nm(i)+'</span>'}).join('<i>→</i>');
     return screen(head()+mid('<div class="cemoji">'+co.emoji+'</div><div class="eyebrow">'+co.label+'</div><h2>'+co.title+'</h2><div class="order">'+order+'</div>',true)+bot(btn('begin','Begin')));
   },
   pass:function(){
-    var i=S.t;
+    var i=who();
     return screen(head()+mid('<div class="eyebrow">Pass to</div><div class="bigname" style="color:'+COL[i]+'">'+nm(i)+'</div><div class="hush">🤫</div>',true)+bot(btn('iam','I’m '+nm(i))));
   },
   pass2:function(){
-    var g=others(S.t);
+    var g=others(who());
     return screen(head()+mid('<div class="eyebrow">Pass to</div><div class="bigname"><span style="color:'+COL[g[0]]+'">'+nm(g[0])+'</span> <span class="amp">&amp;</span> <span style="color:'+COL[g[1]]+'">'+nm(g[1])+'</span></div><div class="hush">🤝</div>',true)+bot(btn('ready','Ready')));
   },
   tot_pick:function(){
     var d=S.d,i=d.a.length,q=TOT[d.q[i]];
-    return screen(head()+mid('<div class="who">'+cname(S.t)+', which is more you?</div>'+pips(5,i)+
+    return screen(head()+mid('<div class="who">'+cname(who())+', pick one</div>'+pips(5,i)+
       '<div class="verdict"></div>'+
       '<div class="duo"><button class="opt a" data-a="pick" data-v="0">'+esc(q[0])+'</button><div class="or">or</div><button class="opt b" data-a="pick" data-v="1">'+esc(q[1])+'</button></div>'));
   },
   tot_guess:function(){
-    var d=S.d,i=d.i,q=TOT[d.q[i]],w=S.t,shown=d.g.length>i,a=d.a[i],g=d.g[i];
+    var d=S.d,i=d.i,q=TOT[d.q[i]],w=who(),shown=d.g.length>i,a=d.a[i],g=d.g[i];
     var res=d.g.map(function(x,k){return x===d.a[k]});
     function opt(ix){
       var cls='opt '+(ix===0?'a':'b'),tag='';
@@ -546,42 +686,42 @@ var V={
   },
   dial_set:function(){
     var d=S.d,i=d.a.length,q=DIAL[d.q[i]];
-    return screen(head()+mid('<div class="who">'+cname(S.t)+', your take?</div>'+pips(2,i)+dialHTML(q,'set',{cur:d.cur}))+
-      bot('<button class="link" data-a="dswap">↻ Swap</button>'+btn('dset',i===0?'Next':'Done')));
+    return screen(head()+mid('<div class="who">'+cname(who())+', your take?</div>'+pips(2,i)+dialHTML(q,'set',{cur:d.cur}))+
+      bot('<button class="link" data-a="dswap">↻ New topic</button>'+btn('dset',i===0?'Next':'Done','',!d.touched)));
   },
   dial_guess:function(){
     var d=S.d,q=DIAL[d.q[d.i]];
-    return screen(head()+mid('<div class="who">'+cname(S.t)+'’s take?</div>'+pips(2,d.i)+dialHTML(q,'guess',{cur:d.cur}))+
-      bot(btn('dlock','Lock in')));
+    return screen(head()+mid('<div class="who">'+cname(who())+'’s take?</div>'+pips(2,d.i)+dialHTML(q,'guess',{cur:d.cur}))+
+      bot(btn('dlock','Lock in','',!d.touched)));
   },
   dial_reveal:function(){
     var d=S.d,q=DIAL[d.q[d.i]],p=dialPts(d.a[d.i],d.g[d.i]);
-    return screen(head()+mid('<div class="who">'+cname(S.t)+'’s take</div>'+pips(2,d.i)+dialHTML(q,'reveal',{a:d.a[d.i],g:d.g[d.i]})+
-      '<div class="late">'+scoreBlock(p,5,true)+'</div>')+bot(btn('dnext','Next')));
+    return screen(head()+mid('<div class="who">'+cname(who())+'’s take</div>'+pips(2,d.i)+dialHTML(q,'reveal',{a:d.a[d.i],g:d.g[d.i]})+
+      '<div class="late">'+scoreBlock(p,5,true)+'</div>')+bot('<button class="btn" id="nx" data-a="dnext" disabled>Next</button>'));
   },
   rank_pick:function(){
     var d=S.d;
-    return screen(head()+mid('<div class="who">'+cname(S.t)+', tap in order</div><div class="prompt">'+esc(RANK[d.q][0])+'</div>'+rankList(d.a))+
-      bot('<button class="link" data-a="rswap">↻ Swap</button>'+btn('rdone','Done','',d.a.length<4)));
+    return screen(head()+mid('<div class="who">'+cname(who())+', tap in order</div><div class="prompt">'+esc(RANK[d.q][0])+'</div>'+rankList(d.a))+
+      bot('<button class="link" data-a="rswap">↻ New list</button>'+btn('rdone','Done','',d.a.length<4)));
   },
   rank_guess:function(){
     var d=S.d;
-    return screen(head()+mid('<div class="who">'+cname(S.t)+'’s order?</div><div class="prompt">'+esc(RANK[d.q][0])+'</div>'+rankList(d.g))+
+    return screen(head()+mid('<div class="who">'+cname(who())+'’s order?</div><div class="prompt">'+esc(RANK[d.q][0])+'</div>'+rankList(d.g))+
       bot(btn('rlock','Lock in','',d.g.length<4)));
   },
   rank_reveal:function(){
-    var d=S.d,items=RANK[d.q][1],w=S.t,p=S.scores[S.c][S.t]||0;
+    var d=S.d,items=RANK[d.q][1],w=who(),p=S.scores[S.c][S.t]||0;
     var rows=d.a.map(function(ix,pos){
       var gp=d.g.indexOf(ix),hit=gp===pos;
       return '<div class="rrow'+(hit?' hit':'')+'" style="--pc:'+COL[w]+';animation-delay:'+(.4+(3-pos)*.55)+'s"><span class="rnum">'+(pos+1)+'</span><span class="rtxt">'+esc(items[ix])+'</span><span class="rg">'+(hit?'✓':'#'+(gp+1))+'</span></div>';
     }).join('');
     return screen(head()+mid('<div class="prompt">'+esc(RANK[d.q][0])+'</div>'+
       '<div class="rank"><div class="rhead"><span>'+nm(w)+'</span><span>Guess</span></div>'+rows+'</div>'+
-      '<div class="late" style="animation-delay:2.9s">'+scoreBlock(p,5,true)+'</div>')+bot(btn('next','Next')));
+      '<div class="late" style="animation-delay:2.9s">'+scoreBlock(p,5,true)+'</div>')+bot('<button class="btn" id="nx" data-a="next" disabled>Next</button>'));
   },
   turn_end:function(){
-    var p=S.scores[S.c][S.t]||0,max=COURSES[S.c].max,g=others(S.t);
-    return screen(head()+mid('<div class="eyebrow">'+cname(g[0])+' &amp; '+cname(g[1])+' on '+cname(S.t)+'</div>'+scoreBlock(p,max),true)+bot(btn('next','Next')));
+    var p=S.scores[S.c][S.t]||0,max=COURSES[S.c].max,g=others(who());
+    return screen(head()+mid('<div class="eyebrow">'+cname(g[0])+' &amp; '+cname(g[1])+' on '+cname(who())+'</div>'+scoreBlock(p,max),true)+bot(btn('next','Next')));
   },
   final:function(){
     var tot=total(),f=tot/TOTAL_MAX,st=f>=.85?5:f>=.7?4:f>=.55?3:f>=.4?2:1,stars='';
@@ -590,14 +730,14 @@ var V={
       var n=0;S.scores[c].forEach(function(x){n+=(x||0)});
       return '<div class="row"><span>'+co.emoji+' '+co.label+'</span><span>'+n+'/'+(co.max*3)+'</span></div>';
     }).join('');
-    var pair=[0,1,2].map(function(i){var n=0;S.scores.forEach(function(r){n+=(r[i]||0)});return n});
+    var pair=[0,0,0];S.scores.forEach(function(r){for(var t=0;t<3;t++){pair[((S.first||0)+t)%3]+=(r[t]||0)}});
     var top=Math.max(pair[0],pair[1],pair[2]);
     var w=[0,1,2].filter(function(i){return pair[i]===top});
     var an=w.length===3?'All three of you':w.map(function(i){var o=others(i);return cname(o[0])+' &amp; '+cname(o[1])}).join('<br>');
     var as=(w.length===1?'on '+nm(w[0])+' · ':'')+top+'/20';
     return '<div class="screen">'+mid(
       '<div class="review"><div class="rs">'+stars+'</div><q>'+REVIEWS[st-1]+'</q><cite>The Table Times</cite></div>'+
-      '<div class="big">'+tot+'<small>/'+TOTAL_MAX+'</small></div>'+
+      '<div class="big">'+tot+'<small>/'+TOTAL_MAX+'</small></div>'+(S.nb?'<div class="eyebrow" style="color:var(--gold)">New best</div>':'')+
       '<div class="rows">'+rows+'</div>'+
       '<div class="award"><div class="eyebrow">🏅 Best double act</div><div class="an">'+an+'</div><div class="as">'+as+'</div></div>',true)+
       bot(btn('again','Play again')+'<button class="link" data-a="home">Names</button>')+'</div>';
@@ -619,6 +759,7 @@ function mountDial(){
   }
   dial.addEventListener('pointerdown',function(e){
     drag=true;needle.classList.add('touched');
+    if(!S.d.touched){S.d.touched=true;var b=app.querySelector('.bot .btn');if(b)b.disabled=false}
     try{dial.setPointerCapture(e.pointerId)}catch(_){}
     set(e);e.preventDefault();
   });
@@ -628,17 +769,20 @@ function mountDial(){
   dial.addEventListener('pointercancel',end);
   dial.addEventListener('touchmove',function(e){e.preventDefault()},{passive:false});
 }
+function enableNx(){var b=document.getElementById('nx');if(b)b.disabled=false}
 var M={
   dial_set:mountDial,
   dial_guess:mountDial,
   dial_reveal:function(anim){
-    if(!anim)return;
+    if(!anim){enableNx();return}
+    later(enableNx,1500);
     var d=S.d,p=dialPts(d.a[d.i],d.g[d.i]);
     later(function(){sfx.tick()},600);
     later(function(){sfx.score(p);if(p===5)burst()},1200);
   },
   rank_reveal:function(anim){
-    if(!anim)return;
+    if(!anim){enableNx();return}
+    later(enableNx,3300);
     var p=S.scores[S.c][S.t]||0;
     for(var k=0;k<4;k++){later(function(){sfx.tick()},400+k*550)}
     later(function(){sfx.score(p);if(p===5)burst()},2900);
@@ -675,7 +819,7 @@ function render(anim,lock){
   }
   app.classList.toggle('still',!anim);
   app.innerHTML=html+(overlay?overlayHTML():'');
-  if(lock)lockUntil=Date.now()+280;
+  if(lock)lockUntil=Date.now()+(anim?450:250);
   try{if(M[ph])M[ph](anim)}catch(err){if(window.console)console.error(err)}
 }
 function go(phase){S.phase=phase;save();render(true)}
@@ -684,7 +828,7 @@ function go(phase){S.phase=phase;save();render(true)}
 function startTurn(){
   var k=kind();
   if(k==='tot')S.d={q:draw('tot',5),a:[],g:[],i:0};
-  else if(k==='dial')S.d={q:draw('dial',2),a:[],g:[],i:0,cur:50};
+  else if(k==='dial')S.d={q:draw('dial',2),a:[],g:[],i:0,cur:50,touched:false};
   else S.d={q:draw('rank',1)[0],a:[],g:[],order:shuffle([0,1,2,3])};
   go('pass');
 }
@@ -695,7 +839,9 @@ function advance(){
   else if(S.c<2){S.c++;S.t=0;go('course')}
   else{
     var tot=total(),best=+LS.get('t43.best')||0;
+    S.nb=best>0&&tot>best;
     if(tot>best)LS.set('t43.best',tot);
+    LS.set('t43.games',(+LS.get('t43.games')||0)+1);
     go('final');
   }
 }
@@ -708,7 +854,7 @@ var A={
     readNames();
     if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
     var names=S.names.map(function(n,i){n=String(n||'').trim().slice(0,12);return n||('Player '+(i+1))});
-    S=fresh();S.names=names;stale=false;
+    S=fresh();S.names=names;S.first=(+LS.get('t43.games')||0)%3;stale=false;
     go('course');
   },
   cont:function(){stale=false;save();render(true)},
@@ -735,15 +881,15 @@ var A={
       record(p);go('turn_end');
     }else{save();render(true)}
   },
-  dswap:function(){var d=S.d;d.q[d.a.length]=draw('dial',1)[0];d.cur=50;save();render(true)},
+  dswap:function(){var d=S.d;d.q[d.a.length]=draw('dial',1)[0];d.cur=50;d.touched=false;save();render(true)},
   dset:function(){
-    var d=S.d;if(d.a.length>=2)return;
-    d.a.push(d.cur);d.cur=50;sfx.tap();
+    var d=S.d;if(d.a.length>=2||!d.touched)return;
+    d.a.push(d.cur);d.cur=50;d.touched=false;sfx.tap();
     if(d.a.length>=2)go('pass2');else{save();render(true)}
   },
   dlock:function(){
-    var d=S.d;if(d.g.length>d.i)return;
-    d.g.push(d.cur);d.cur=50;go('dial_reveal');
+    var d=S.d;if(d.g.length>d.i||!d.touched)return;
+    d.g.push(d.cur);d.cur=50;d.touched=false;go('dial_reveal');
   },
   dnext:function(){
     var d=S.d;d.i++;
@@ -762,7 +908,7 @@ var A={
   quit:function(){overlay=true;render(false)},
   quitNo:function(){overlay=false;render(false)},
   quitYes:function(){overlay=false;S=keepNames();go('home')},
-  again:function(){S=keepNames();go('course')},
+  again:function(){S=keepNames();S.first=(+LS.get('t43.games')||0)%3;go('course')},
   home:function(){S=keepNames();go('home')}
 };
 
