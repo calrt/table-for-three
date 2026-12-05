@@ -1,4 +1,4 @@
-const CACHE = 't43-v2';
+const CACHE = 't43-v3';
 const ASSETS = [
   './',
   'index.html',
@@ -32,7 +32,9 @@ function store(req, res) {
 }
 
 function cached(req) {
-  return caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('index.html'));
+  return caches.match(req, { ignoreSearch: true })
+    .then((hit) => hit || caches.match('index.html'))
+    .catch(() => undefined);
 }
 
 // The page itself: fresh from the network when it answers quickly, otherwise the saved copy.
