@@ -1,4 +1,4 @@
-const CACHE = 't43-v3';
+const CACHE = 't43-v4';
 const ASSETS = [
   './',
   'index.html',
